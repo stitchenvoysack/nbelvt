@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# macOS
+.DS_Store
+
+# Compiled binaries
+/quantum-go
+wikigraph/
+
+# Generated output
+wiki_graph.json
+
+# IDE / tool files
+.csgdaa-code/
+
+# Python virtualenv (for Qiskit verification)
+venv/
+__pycache__/
+*.pyc
